@@ -1,0 +1,273 @@
+@import "tailwindcss";
+
+/* ──────────────────────────────────────────────────────────────
+   KPS design tokens
+   One source of truth for colour, type and rhythm.
+   ────────────────────────────────────────────────────────────── */
+@theme {
+  /* Colour — institutional navy, warm paper grounds, restrained gold */
+  --color-navy: #142b45;
+  --color-navy-deep: #0d1d30;
+  --color-navy-soft: #23415f;
+  --color-paper: #faf9f6;
+  --color-ivory: #f3efe7;
+  --color-mist: #f0f1f2;
+  --color-ink: #252a30;
+  --color-ink-muted: #565d66;
+  --color-line: #ddd7cc;
+  --color-line-dark: #2e4560;
+  --color-gold: #b89a62; /* decorative + text on navy only (≈5.9:1) */
+  --color-gold-ink: #7d6538; /* gold-toned small text on light grounds (≈5.4:1) */
+  --color-on-navy-muted: #b7c2cf;
+
+  /* Typefaces — loaded through next/font in layout.tsx */
+  --font-serif: var(--font-newsreader), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+
+  /* Fluid type scale (min at 360px, max at ~1440px) */
+  --text-micro: 0.75rem;
+  --text-micro--line-height: 1.4;
+  --text-micro--letter-spacing: 0.14em;
+  --text-display: clamp(2.6rem, 1.6rem + 4.1vw, 5.1rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.022em;
+  --text-h2: clamp(2.05rem, 1.45rem + 2.65vw, 3.75rem);
+  --text-h2--line-height: 1.06;
+  --text-h2--letter-spacing: -0.018em;
+  --text-h3: clamp(1.45rem, 1.2rem + 1.05vw, 2.1rem);
+  --text-h3--line-height: 1.15;
+  --text-statement: clamp(1.6rem, 1.12rem + 2.1vw, 2.85rem);
+  --text-statement--line-height: 1.22;
+  --text-statement--letter-spacing: -0.012em;
+  --text-lead: clamp(1.1rem, 1.02rem + 0.38vw, 1.3rem);
+  --text-lead--line-height: 1.55;
+  --text-register: clamp(3.25rem, 2rem + 5.5vw, 7rem);
+  --text-register--line-height: 0.9;
+  --text-register--letter-spacing: -0.03em;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --breakpoint-xs: 30rem;
+}
+
+/* ── Layout primitives ─────────────────────────────────────── */
+
+/* Page shell: the single horizontal measure every section aligns to */
+@utility shell {
+  width: 100%;
+  max-width: 90rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4.2vw, 4rem);
+}
+
+/* Editorial grid: 4 → 8 → 12 columns */
+@utility grid-editorial {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: clamp(1rem, 2vw, 1.75rem);
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+/* Vertical rhythm for sections */
+@utility section-y {
+  padding-block: clamp(4.5rem, 3rem + 6vw, 9rem);
+}
+
+/* Small-caps labels used for eyebrows, captions and metadata */
+@utility label {
+  font-family: var(--font-sans);
+  font-size: var(--text-micro);
+  line-height: var(--text-micro--line-height);
+  letter-spacing: var(--text-micro--letter-spacing);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Long-form measure */
+@utility measure {
+  max-width: 34em;
+}
+
+/* ── Base ──────────────────────────────────────────────────── */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  @media (width >= 64rem) {
+    body {
+      font-size: 1.125rem;
+    }
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    text-wrap: balance;
+    font-optical-sizing: auto;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-navy);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold-ink);
+    outline-offset: 3px;
+  }
+  .on-navy :focus-visible {
+    outline-color: var(--color-gold);
+  }
+}
+
+/* ── Scroll reveal (progressive: content is visible without JS) ─ */
+@media (prefers-reduced-motion: no-preference) {
+  .js-reveal [data-reveal] {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.9s var(--ease-editorial),
+      transform 0.9s var(--ease-editorial);
+    transition-delay: calc(var(--reveal-delay, 0) * 1ms);
+  }
+  .js-reveal [data-reveal][data-revealed] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ── Photograph placeholder texture ────────────────────────── */
+.media-pending {
+  background-color: #e7e1d6;
+  background-image:
+    repeating-linear-gradient(
+      135deg,
+      transparent 0 11px,
+      rgb(20 43 69 / 0.045) 11px 12px
+    ),
+    linear-gradient(160deg, #ece7dd 0%, #ddd5c7 100%);
+}
+.media-pending[data-tone="dark"] {
+  background-color: #1b3350;
+  background-image:
+    repeating-linear-gradient(
+      135deg,
+      transparent 0 11px,
+      rgb(250 249 246 / 0.04) 11px 12px
+    ),
+    linear-gradient(160deg, #1d3756 0%, #132a43 100%);
+}
+
+/* Horizontal strip: hide scrollbar chrome but keep it scrollable */
+.strip {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+
+/* ── Bleeds: let an element run past the shell to the viewport edge ── */
+@utility bleed-right {
+  margin-right: calc(-1 * (max(0px, (100vw - 90rem) / 2) + clamp(1.25rem, 4.2vw, 4rem)));
+}
+@utility bleed-x {
+  margin-inline: calc(-1 * clamp(1.25rem, 4.2vw, 4rem));
+  padding-inline: clamp(1.25rem, 4.2vw, 4rem);
+}
+@layer base {
+  body {
+    overflow-x: clip;
+  }
+}
+
+/* ── Credentials band: hairline dividers that follow the grid at each breakpoint ── */
+.credential {
+  padding-inline: 1rem;
+}
+.credential:nth-child(odd) {
+  padding-left: 0;
+}
+.credential:nth-child(even) {
+  border-left-width: 1px;
+}
+.credential:nth-child(n + 3) {
+  border-top-width: 1px;
+}
+@media (width >= 48rem) {
+  .credential,
+  .credential:nth-child(odd),
+  .credential:nth-child(even) {
+    padding-left: 1.25rem;
+    border-left-width: 1px;
+    border-top-width: 0;
+  }
+  .credential:nth-child(3n + 1) {
+    padding-left: 0;
+    border-left-width: 0;
+  }
+  .credential:nth-child(n + 4) {
+    border-top-width: 1px;
+  }
+}
+@media (width >= 64rem) {
+  .credential:nth-child(n) {
+    padding-left: 1.25rem;
+    border-left-width: 1px;
+    border-top-width: 0;
+  }
+  .credential:first-child {
+    padding-left: 0;
+    border-left-width: 0;
+  }
+}
+
+@utility bleed-left {
+  margin-left: calc(-1 * (max(0px, (100vw - 90rem) / 2) + clamp(1.25rem, 4.2vw, 4rem)));
+}
+
+/* ── Mobile menu sheet entrance (once per open; none under reduced motion) ── */
+@media (prefers-reduced-motion: no-preference) {
+  .sheet-in:not([hidden]) {
+    animation: sheet-in 0.38s var(--ease-editorial);
+  }
+  .sheet-in:not([hidden]) nav > ol > li {
+    animation: sheet-row-in 0.5s var(--ease-editorial) both;
+  }
+  .sheet-in:not([hidden]) nav > ol > li:nth-child(2) { animation-delay: 30ms; }
+  .sheet-in:not([hidden]) nav > ol > li:nth-child(3) { animation-delay: 60ms; }
+  .sheet-in:not([hidden]) nav > ol > li:nth-child(4) { animation-delay: 90ms; }
+  .sheet-in:not([hidden]) nav > ol > li:nth-child(5) { animation-delay: 120ms; }
+  .sheet-in:not([hidden]) nav > ol > li:nth-child(6) { animation-delay: 150ms; }
+}
+@keyframes sheet-in {
+  from { opacity: 0; }
+}
+@keyframes sheet-row-in {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+/* The phone admissions bar steps aside while the menu sheet is open */
+html[data-menu-open] .mobile-action-bar {
+  display: none;
+}

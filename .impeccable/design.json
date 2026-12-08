@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T07:12:44.363Z",
+  "title": "Design System: KPS Institute of Management & Technology, Pune",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Prospectus Navy",
+        "canonical": "#142b45",
+        "oklch": "oklch(28.5% 0.056 -107.1)",
+        "tonalRamp": [
+          "#090b0f",
+          "#1e262f",
+          "#354354",
+          "#4d637d",
+          "#6e85a0",
+          "#96a7bb",
+          "#c0cad7",
+          "#ebeff4"
+        ]
+      },
+      "navy-deep": {
+        "role": "primary",
+        "displayName": "Night Navy",
+        "canonical": "#0d1d30",
+        "oklch": "oklch(22.7% 0.043 -106.2)",
+        "tonalRamp": [
+          "#090b0e",
+          "#20262d",
+          "#384350",
+          "#536377",
+          "#738499",
+          "#9aa6b6",
+          "#c2cad3",
+          "#ebeff3"
+        ]
+      },
+      "navy-soft": {
+        "role": "primary",
+        "displayName": "Slate Navy",
+        "canonical": "#23415f",
+        "oklch": "oklch(36.7% 0.063 -110.1)",
+        "tonalRamp": [
+          "#080c0f",
+          "#1d2630",
+          "#324456",
+          "#496480",
+          "#6985a3",
+          "#93a7bd",
+          "#becbd8",
+          "#eaeff5"
+        ]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Crest Gold",
+        "canonical": "#b89a62",
+        "oklch": "oklch(70.1% 0.082 82.3)",
+        "tonalRamp": [
+          "#0e0b06",
+          "#2c2414",
+          "#4f3f21",
+          "#755d2e",
+          "#987e4f",
+          "#b5a381",
+          "#d3c8b4",
+          "#f3eee5"
+        ]
+      },
+      "gold-ink": {
+        "role": "secondary",
+        "displayName": "Ledger Gold",
+        "canonical": "#7d6538",
+        "oklch": "oklch(52.0% 0.069 81.9)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#2b2417",
+          "#4d4027",
+          "#735e38",
+          "#957f58",
+          "#b3a387",
+          "#d1c8b7",
+          "#f2eee7"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Prospectus Paper",
+        "canonical": "#faf9f6",
+        "oklch": "oklch(98.2% 0.004 91.4)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424240",
+          "#62615f",
+          "#838280",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Warm Ivory",
+        "canonical": "#f3efe7",
+        "oklch": "oklch(95.3% 0.011 84.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#44423e",
+          "#64615b",
+          "#85827c",
+          "#a7a5a0",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#f0f1f2",
+        "oklch": "oklch(95.8% 0.002 -112.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#414242",
+          "#606162",
+          "#828283",
+          "#a4a5a6",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#252a30",
+        "oklch": "oklch(28.3% 0.013 -107.0)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232527",
+          "#3f4246",
+          "#5d6268",
+          "#7e8389",
+          "#a1a5aa",
+          "#c7c9cc",
+          "#edeef0"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#565d66",
+        "oklch": "oklch(47.5% 0.017 -105.3)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232528",
+          "#3e4248",
+          "#5c626a",
+          "#7c838b",
+          "#a1a5ac",
+          "#c6c9cd",
+          "#edeef0"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#ddd7cc",
+        "oklch": "oklch(88.1% 0.016 82.8)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262522",
+          "#45423c",
+          "#656158",
+          "#868279",
+          "#a8a59e",
+          "#cbc9c5",
+          "#efeeed"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Rule on Navy",
+        "canonical": "#2e4560",
+        "oklch": "oklch(38.4% 0.055 -106.9)",
+        "tonalRamp": [
+          "#090b0f",
+          "#1e262f",
+          "#354354",
+          "#4e637c",
+          "#6e849f",
+          "#97a7ba",
+          "#c0cad6",
+          "#ebeff4"
+        ]
+      },
+      "on-navy-muted": {
+        "role": "neutral",
+        "displayName": "Mist on Navy",
+        "canonical": "#b7c2cf",
+        "oklch": "oklch(81.0% 0.022 -107.5)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222529",
+          "#3d4349",
+          "#5a626c",
+          "#7a838e",
+          "#9fa6ae",
+          "#c5c9ce",
+          "#edeff1"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error Red",
+        "canonical": "#9b2c2c",
+        "oklch": "oklch(46.5% 0.147 24.9)",
+        "tonalRamp": [
+          "#130807",
+          "#3b1a17",
+          "#6a2b28",
+          "#9d3e3a",
+          "#c3605a",
+          "#d88f88",
+          "#eabcb8",
+          "#fde9e7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The single hero headline."
+      },
+      "register": {
+        "displayName": "Register",
+        "purpose": "Programme abbreviations set very large in ruled registers."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings (h2)."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Editorial statements and pull quotes."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sub-headings (h3), programme titles, form title."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Introductory paragraphs under headlines."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text below 64rem; max measure 34em."
+      },
+      "body-large": {
+        "displayName": "Body (desktop)",
+        "purpose": "Running text from 64rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Eyebrows, section labels, field labels, metadata; uppercase."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-drop",
+        "value": "0 24px 48px -32px rgb(20 43 69 / 0.35)",
+        "purpose": "Desktop navigation dropdown panel only. The only shadow in the system."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-editorial",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Reveals, header condensing, image hover scale."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 0→1, translateY 14px→0, 900ms ease-editorial, once",
+        "purpose": "Single scroll reveal per block; off under prefers-reduced-motion; content visible without JS."
+      },
+      {
+        "name": "duration-fast",
+        "value": "300ms",
+        "purpose": "Colour, border and arrow-nudge transitions."
+      },
+      {
+        "name": "duration-medium",
+        "value": "500ms",
+        "purpose": "Header condense, border-colour changes, register code tint."
+      },
+      {
+        "name": "duration-slow",
+        "value": "700ms",
+        "purpose": "Photograph hover scale (1.03) in register rows."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "30rem"
+      },
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      },
+      {
+        "name": "xl",
+        "value": "80rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Navy, square, trailing arrow; the main call to action (Admission enquiry, Enquire, Submit).",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Admission enquiry <svg aria-hidden=\"true\" viewBox=\"0 0 20 20\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-btn-primary{display:inline-flex;min-height:48px;min-width:15rem;align-items:center;justify-content:space-between;gap:24px;padding:12px 20px;font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;font-size:0.95rem;font-weight:500;letter-spacing:0.01em;text-decoration:none;border-radius:0;transition:background-color .3s,color .3s,border-color .3s;background:var(--color-navy,#142b45);color:var(--color-paper,#faf9f6);border:0}.ds-btn-primary svg{transition:transform .3s}.ds-btn-primary:hover{background:var(--color-navy-deep,#0d1d30)}.ds-btn-primary:hover svg{transform:translateX(4px)}.ds-btn-primary:focus-visible{outline:2px solid var(--color-gold-ink,#7d6538);outline-offset:3px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Hairline navy border that fills navy on hover; secondary actions on light grounds.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">View programmes <svg aria-hidden=\"true\" viewBox=\"0 0 20 20\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-btn-outline{display:inline-flex;min-height:48px;min-width:15rem;align-items:center;justify-content:space-between;gap:24px;padding:12px 20px;font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;font-size:0.95rem;font-weight:500;letter-spacing:0.01em;text-decoration:none;border-radius:0;transition:background-color .3s,color .3s,border-color .3s;background:transparent;color:var(--color-navy,#142b45);border:1px solid rgb(20 43 69 / .3)}.ds-btn-outline svg{transition:transform .3s}.ds-btn-outline:hover{background:var(--color-navy,#142b45);border-color:var(--color-navy,#142b45);color:var(--color-paper,#faf9f6)}.ds-btn-outline:hover svg{transform:translateX(4px)}.ds-btn-outline:focus-visible{outline:2px solid var(--color-gold-ink,#7d6538);outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Hairline underline that darkens on hover, with an arrow that nudges; secondary navigation inside sections.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Explore programmes <svg aria-hidden=\"true\" viewBox=\"0 0 20 20\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-text-link{display:inline-flex;align-items:center;gap:12px;padding-bottom:4px;border-bottom:1px solid rgb(20 43 69 / .25);color:var(--color-navy,#142b45);font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;font-size:.95rem;font-weight:500;text-decoration:none;transition:border-color .3s}.ds-text-link svg{transition:transform .3s}.ds-text-link:hover{border-color:var(--color-navy,#142b45)}.ds-text-link:hover svg{transform:translateX(4px)}.ds-text-link:focus-visible{outline:2px solid var(--color-gold-ink,#7d6538);outline-offset:3px}"
+    },
+    {
+      "name": "Underline Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Label above, underline-only input; navy rule on focus, Error Red rule and message on error.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-name\">Candidate name</label><input class=\"ds-input\" id=\"ds-name\" type=\"text\"></div><div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-mob\">Mobile number</label><input class=\"ds-input\" id=\"ds-mob\" aria-invalid=\"true\" value=\"12345\"><p class=\"ds-error\">Enter a valid 10-digit Indian mobile number.</p></div>",
+      "css": ".ds-field{max-width:22rem;margin-bottom:24px;font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif}.ds-field-label{font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--color-ink-muted,#565d66)}.ds-input{display:block;width:100%;margin-top:8px;padding:10px 0;border:0;border-bottom:1px solid rgb(37 42 48 / .3);background:transparent;color:var(--color-ink,#252a30);font:inherit;font-size:1.02rem;border-radius:0;transition:border-color .3s}.ds-input:focus{outline:none;border-bottom-color:var(--color-navy,#142b45)}.ds-input:focus-visible{outline:2px solid var(--color-gold-ink,#7d6538);outline-offset:3px}.ds-input[aria-invalid=true]{border-bottom-color:#9b2c2c}.ds-error{margin:8px 0 0;font-size:.85rem;color:#9b2c2c}"
+    },
+    {
+      "name": "Section Label",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "Gold numeral, uppercase section name, hairline to the edge; opens every section.",
+      "html": "<p class=\"ds-section-label\"><span class=\"ds-sl-num\">02</span><span>Academic programmes</span><span class=\"ds-sl-rule\"></span></p>",
+      "css": ".ds-section-label{display:flex;align-items:center;gap:16px;max-width:36rem;font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--color-ink-muted,#565d66)}.ds-sl-num{color:var(--color-gold-ink,#7d6538);font-variant-numeric:tabular-nums}.ds-sl-rule{flex:1;height:1px;background:var(--color-line,#ddd7cc)}"
+    },
+    {
+      "name": "Register Row",
+      "kind": "custom",
+      "refersTo": "register",
+      "description": "Ruled row with a huge serif code, title and facts, and a square arrow cell that fills navy on hover.",
+      "html": "<a class=\"ds-register\" href=\"#\"><span class=\"ds-reg-code\">MBA</span><span class=\"ds-reg-text\"><span class=\"ds-reg-title\">Master of Business Administration</span><span class=\"ds-reg-meta\">2 years · 4 semesters · Intake 120</span></span><span class=\"ds-reg-arrow\"><svg aria-hidden=\"true\" viewBox=\"0 0 20 20\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\" stroke-linecap=\"square\"/></svg></span></a>",
+      "css": ".ds-register{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:32px;padding:32px 0;border-bottom:1px solid var(--color-line,#ddd7cc);text-decoration:none;color:inherit}.ds-reg-code{font-family:Newsreader, Georgia, serif;font-size:4.5rem;line-height:.9;letter-spacing:-.03em;color:var(--color-navy,#142b45);transition:color .5s}.ds-reg-title{display:block;font-family:Newsreader, Georgia, serif;font-size:1.6rem;line-height:1.15;color:var(--color-navy,#142b45)}.ds-reg-meta{display:block;margin-top:8px;font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;font-size:.95rem;color:var(--color-ink-muted,#565d66)}.ds-reg-arrow{display:flex;width:48px;height:48px;align-items:center;justify-content:center;border:1px solid rgb(20 43 69 / .25);color:var(--color-navy,#142b45);transition:background-color .3s,color .3s,border-color .3s}.ds-register:hover .ds-reg-code{color:var(--color-gold-ink,#7d6538)}.ds-register:hover .ds-reg-arrow{background:var(--color-navy,#142b45);border-color:var(--color-navy,#142b45);color:var(--color-paper,#faf9f6)}.ds-register:focus-visible{outline:2px solid var(--color-gold-ink,#7d6538);outline-offset:3px}"
+    },
+    {
+      "name": "Disclosure Tag",
+      "kind": "chip",
+      "refersTo": "disclosure-tag",
+      "description": "Mandatory label pinned to stock photographs and architectural renders.",
+      "html": "<div class=\"ds-media\"><span class=\"ds-tag\">Representative Image</span></div><div class=\"ds-media ds-media-alt\"><span class=\"ds-tag\">Architectural Visualisation</span></div>",
+      "css": ".ds-media{position:relative;display:inline-block;width:14rem;aspect-ratio:4/3;margin-right:12px;background:linear-gradient(160deg,#ece7dd,#ddd5c7)}.ds-media-alt{aspect-ratio:4/5;width:10rem}.ds-tag{position:absolute;left:12px;bottom:12px;padding:4px 8px;background:rgb(13 29 48 / .8);color:rgb(250 249 246 / .9);font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;font-size:.6rem;line-height:1;font-weight:500;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Paper header bar; ink items hovering to navy; gold underline draws in on the open group; square Enquire button.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-brand\">KPS</span><ul><li><a href=\"#\">About</a></li><li><a href=\"#\" class=\"is-open\" aria-expanded=\"true\">Academics</a></li><li><a href=\"#\">Admissions</a></li><li><a href=\"#\">Placements</a></li></ul><a class=\"ds-nav-cta\" href=\"#\">Enquire <svg aria-hidden=\"true\" viewBox=\"0 0 20 20\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\" stroke-linecap=\"square\"/></svg></a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:32px;height:72px;padding:0 24px;background:var(--color-paper,#faf9f6);border-bottom:1px solid var(--color-line,#ddd7cc);font-family:'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif}.ds-nav-brand{font-family:Newsreader, Georgia, serif;font-size:1.6rem;color:var(--color-navy,#142b45)}.ds-nav ul{display:flex;height:100%;margin:0;padding:0;list-style:none}.ds-nav li a{position:relative;display:flex;height:100%;align-items:center;padding:0 12px;color:var(--color-ink,#252a30);font-size:.95rem;text-decoration:none;transition:color .3s}.ds-nav li a::after{content:\"\";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:var(--color-gold,#b89a62);transform:scaleX(0);transform-origin:left;transition:transform .3s}.ds-nav li a:hover,.ds-nav li a.is-open{color:var(--color-navy,#142b45)}.ds-nav li a.is-open::after{transform:scaleX(1)}.ds-nav li{display:flex;height:72px}.ds-nav-cta{display:inline-flex;min-height:44px;align-items:center;gap:24px;padding:0 20px;background:var(--color-navy,#142b45);color:var(--color-paper,#faf9f6);font-size:.95rem;font-weight:500;text-decoration:none;transition:background-color .3s}.ds-nav-cta:hover{background:var(--color-navy-deep,#0d1d30)}.ds-nav a:focus-visible{outline:2px solid var(--color-gold-ink,#7d6538);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pune Prospectus",
+    "overview": "The KPS site reads like a printed college prospectus, custom-made for a new Pune institute and translated into the web: warm paper, navy ink, a serif that carries authority without stiffness, and gold used the way a crest uses it, sparingly and with meaning. Content is laid out the way a good prospectus lays it out: numbered sections, ruled registers, facts set in tidy columns, large and carefully cropped photographs, generous margins. It should feel like a modern Indian institution that knows exactly what it offers and states it plainly.\n\nThe system earns trust through restraint and structure, not decoration. Hairline rules do the work that shadows and cards do elsewhere. Asymmetric twelve-column compositions change from section to section, so the page has rhythm rather than repetition: a sticky index beside a mosaic, a full-bleed photograph with an inset title, a register of programmes, a navy ledger beside a form. Ivory and navy grounds alternate selectively to pace the scroll.\n\nIt must not look like a government portal, a generic corporate template, a SaaS landing page or an AI-generated website. Every page and section should feel designed for KPS specifically: consistent in voice, never identical in composition.\n\nThis document defines a vocabulary, not a template. Tokens, type, rules and the signature components are shared across the whole site; page layouts are not. Each inner page composes that vocabulary into its own editorial arrangement, chosen for its content, the way each spread of a well-made prospectus is laid out for what it has to say.",
+    "keyCharacteristics": [
+      "Newsreader serif headlines over IBM Plex Sans text, set at a generous fluid scale.",
+      "Deep navy, warm paper and ivory, with a restrained muted gold.",
+      "Hairline rules, ruled lists and numbered section labels instead of cards and shadows.",
+      "Asymmetric editorial compositions on a 4 / 8 / 12-column grid, with a different layout for each section.",
+      "Large photography with deliberate crops, bleeds and insets, always honestly labelled.",
+      "Quiet motion: a single fade-and-rise reveal, nudging arrows, drawn underlines.",
+      "Institutional claims appear only once verified. The design holds its shape whether or not they are present."
+    ],
+    "rules": [
+      {
+        "name": "The Seal Rule",
+        "body": "Gold is a seal, not a paint. It appears as small marks (the star, a numeral, an underline, a focus ring) and never fills a button, a panel or a background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Gold Rule",
+        "body": "On light grounds, gold text is always Ledger Gold. Crest Gold is text-safe only on navy.",
+        "section": "colors"
+      },
+      {
+        "name": "The Selective Ivory Rule",
+        "body": "Ivory and mist grounds are pacing devices. Never alternate grounds mechanically section by section; most sections sit on paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Regular-Weight Serif Rule",
+        "body": "Headlines are always Newsreader at 400. Hierarchy comes from size, optical sizing and space, never from bold serif.",
+        "section": "typography"
+      },
+      {
+        "name": "The Label Grammar Rule",
+        "body": "Every section opens with a numbered label: a gold numeral, the section name in uppercase Label style, and a hairline running to the edge of its column.",
+        "section": "typography"
+      },
+      {
+        "name": "The Balanced Headline Rule",
+        "body": "Headings use balanced wrapping and paragraphs use pretty wrapping. Hand-placed line breaks are not used in headlines.",
+        "section": "typography"
+      },
+      {
+        "name": "The Own-Composition Rule",
+        "body": "Every page gets its own editorial composition, designed for its content. Consistency comes from the shared vocabulary (shell and grid, the type scale, Section Labels, hairline rules, ledgers, the Media Frame, buttons and fields), never from repeating a page structure. The homepage arrangement below is a record of one page, not a pattern to copy.",
+        "section": "layout"
+      },
+      {
+        "name": "The Ruled-Not-Raised Rule",
+        "body": "Group content with hairlines, ruled lists and grounds. Shadows, elevated cards and floating tiles are not part of this system.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open every major section with the numbered Section Label, and give each section its own asymmetric composition on the 12-column grid.",
+      "Do set headlines in Newsreader 400 and facts, forms and navigation in IBM Plex Sans; keep running text within a 34em measure.",
+      "Do separate and group content with hairline rules, ruled lists and definition lists in Rule (or Rule on Navy).",
+      "Do use Ledger Gold for gold-toned text on light grounds and keep Crest Gold for marks, and for text on navy only.",
+      "Do use ivory and mist grounds selectively to pace a page, and navy grounds for one or two feature sections per page.",
+      "Do crop photographs deliberately: fixed ratios, set focal points, an occasional bleed or framed inset. Always keep the \"Representative Image\" or \"Architectural Visualisation\" tag on stock and rendered images.",
+      "Do keep buttons square (or subtly rounded at 2px at most), with a trailing arrow that nudges 4px on hover.",
+      "Do make every form field underline-only, with a visible label, a navy focus rule, an Error Red message linked to the field, and focus moved to the first error.",
+      "Do keep a 2px gold focus outline on every interactive element, touch targets of at least 44px, and text contrast at WCAG 2.2 AA or better.",
+      "Do keep motion to the single fade-and-rise reveal and small hover transitions, all disabled under reduced motion.",
+      "Do allow for longer Marathi strings: no fixed-width text containers, and labels that can wrap.",
+      "Do give every inner page its own composition built from the shared vocabulary, and read every regulatory or trust claim through the verified-claims source."
+    ],
+    "donts": [
+      "Don't build rounded card-heavy layouts, drop-shadow tiles or generic SaaS-style feature grids.",
+      "Don't use gradient backgrounds, glassmorphism, glows or decorative effects. The only ornament is the crest star.",
+      "Don't show animated statistics, fabricated numbers, ranking badges or unverified trust-logo strips.",
+      "Don't use repetitive three-icon feature rows or generic icon-grid sections.",
+      "Don't repeat a section layout from one section to the next, or build pages from predictable template structures. Don't copy the homepage's section arrangement onto inner pages.",
+      "Don't hard-code or restyle around an unverified AICTE, DTE, SPPU, intake or trust claim, and don't present one as confirmed.",
+      "Don't use pill-shaped buttons, oversized rounded containers or floating elements.",
+      "Don't use a generic stock-photo hero without intentional art direction, or present stock photography as KPS students, staff or facilities.",
+      "Don't add parallax, excessive animation or distracting scroll interactions.",
+      "Don't use bold serif headlines or Crest Gold text on paper or ivory (2.5:1).",
+      "Don't make the site resemble a government portal, a generic corporate template, a SaaS landing page or an AI-generated website."
+    ]
+  }
+}
